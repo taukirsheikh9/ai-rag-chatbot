@@ -1,0 +1,5 @@
+-r requirements.txt
+
+pytest==9.2.0
+# Transport used by Starlette's TestClient (preferred over `httpx` since Starlette 1.10).
+httpx2==2.16.2

@@ -1,0 +1,20 @@
+# Keep the build context small and never send secrets or local data to the daemon.
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+data/
+tests/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+.git/
+Dockerfile
+docker-compose.yml

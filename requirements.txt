@@ -1,0 +1,22 @@
+# Runtime dependencies, pinned to the versions the test suite was verified against.
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+pydantic==2.14.4
+pydantic-settings==2.16.3
+# Multipart form parsing for file uploads (required by FastAPI's UploadFile)
+python-multipart==0.0.34
+
+# PDF extraction. PyMuPDF 2.x bundles layout/ML extras (onnxruntime, numpy,
+# networkx) that plain text extraction does not need.
+pymupdf==1.28.2
+
+# Text chunking
+langchain-text-splitters==1.2.0
+
+# Embeddings (OpenAI via LangChain) and vector database
+langchain-openai==1.8.5
+chromadb==1.5.9
+
+# Prompts, messages and conversation orchestration
+langchain-core==1.8.5
+langgraph==1.2.24

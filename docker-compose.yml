@@ -1,0 +1,16 @@
+services:
+  api:
+    build: .
+    image: ai-rag-chatbot:latest
+    env_file: .env
+    environment:
+      # Always store vectors in the mounted volume, whatever .env says.
+      CHROMA_PERSIST_DIR: /app/data/chroma
+    ports:
+      - "${API_PORT:-8000}:8000"
+    volumes:
+      - chroma-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  chroma-data:
